@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-15T15:20:51.239505+00:00",
+  "last_updated": "2026-11-29T16:43:22.487293+00:00",
   "sources": [
     {
       "doi": "10.2196/games.3804",
@@ -24362,6 +24362,126 @@
       "read_date": null,
       "bibtex_key": "meng_2026_game",
       "last_updated": "2026-11-15T15:20:51.239486+00:00"
+    },
+    {
+      "doi": "10.3390/mti5120080",
+      "title": "The Effect of Multiplayer Video Games on Incidental and Intentional L2 Vocabulary Learning: The Case of Among Us",
+      "authors": [
+        {
+          "name": "José Ramón Calvo‐Ferrer",
+          "affiliation": "University of Alicante"
+        },
+        {
+          "name": "Jose Ramon Belda-Medina",
+          "affiliation": "University of Alicante"
+        }
+      ],
+      "year": 2021,
+      "venue": "Multimodal Technologies and Interaction",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "https://doi.org/10.3390/mti5120080",
+      "abstract": "Vocabulary learning has been traditionally considered central to second language learning. It may take place either intentionally, by means of deliberate attempts to commit factual information to memory, or incidentally, as a consequence of other cognitive processes involving comprehension. Video games, which have been extensively employed in educational contexts to understand lexical development in foreign languages, foster both exposure to and the production of authentic and meaning-focused vocabulary. An empirical study was conducted to explore the effect of playing an online multiplayer social deduction game (i.e., a game in which players attempt to uncover each other’s hidden role) on incidental and intentional second language (L2) vocabulary learning. Secondary school pre-intermediate English as a Foreign Language (EFL) students (n = 54) took a vocabulary pre-test that identified eight unknown words likely to appear in the video game Among Us. Then, students were randomly assigned to different groups of players and to different learning conditions—within each group, half of the players were given a list of phrases containing such target words, which they were encouraged to meaningfully use in the game by means of written interaction. In doing so, students learnt some target words intentionally and provided contextualized incidental exposure to other players. They took a vocabulary test after two sessions of practice with the game to explore intentional and incidental L2 vocabulary learning gains. The pre- and post-tests suggested, among other results, that players using new L2 words in the game Among Us would retain more vocabulary than players only encountering them, that vocabulary intentionally input helped other users trigger incidental vocabulary learning, and that repetition had a positive effect on L2 vocabulary learning.",
+      "citation_count": 83,
+      "is_open_access": true,
+      "open_access_url": "https://www.mdpi.com/2414-4088/5/12/80/pdf?version=1639540842",
+      "source_api": "openalex",
+      "status": "screened",
+      "relevance_tags": [
+        "multiplayer_simulations"
+      ],
+      "chapter_relevance": [
+        "ch2_multiplayer_simulations"
+      ],
+      "reading_notes_path": null,
+      "user_rating": null,
+      "added_date": "2026-11-29",
+      "read_date": null,
+      "bibtex_key": "calvoferrer_2021_the",
+      "last_updated": "2026-11-29T16:43:22.375107+00:00"
+    },
+    {
+      "doi": "10.1007/s42452-025-07561-6",
+      "title": "Revolutionizing agriculture: a review of smart farming technologies for a sustainable future",
+      "authors": [
+        {
+          "name": "Moorthi Nivas Raj",
+          "affiliation": "Tamil Nadu Agricultural University"
+        },
+        {
+          "name": "M Prahadeeswaran",
+          "affiliation": "Tamil Nadu Agricultural University"
+        }
+      ],
+      "year": 2025,
+      "venue": "Discover Applied Sciences",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "https://doi.org/10.1007/s42452-025-07561-6",
+      "abstract": "This review critically examines the transformative potential of smart farming technologies in addressing the global food security challenge posed by climate change, rising populations, and dwindling resources. The study bridges existing research gaps by integrating findings across diverse technological domains—Artificial Intelligence (AI), Internet of Things (IoT), Unmanned Aerial Vehicles (UAVs), robotics, and deep learning—to present a unified perspective on Agriculture 4.0. Unlike previous studies that isolate individual innovations, this paper emphasizes their convergence in creating efficient, data-driven ecosystems. Findings reveal that AI-enabled models improved yield prediction by 20%, UAVs reduced water and fertilizer use by up to 96% and 40% respectively, and IoT-based smart irrigation systems enhanced crop productivity by 25%. The review also highlights successful applications such as disease diagnosis with over 90% accuracy, autonomous robots for precision farming, and aquaponic systems reducing water usage by 90%. Despite these advances, adoption is hindered by infrastructural, financial, and data governance challenges. By applying PRISMA methodology to analyze 63 high-impact studies from 2019 to 2024, this review proposes actionable pathways including policy incentives, scalable architectures, and capacity-building to democratize access and foster sustainability. This work contributes a comprehensive synthesis and practical roadmap for accelerating smart agriculture adoption in both developed and resource-constrained settings.",
+      "citation_count": 148,
+      "is_open_access": true,
+      "open_access_url": "https://link.springer.com/content/pdf/10.1007/s42452-025-07561-6.pdf",
+      "source_api": "openalex",
+      "status": "screened",
+      "relevance_tags": [
+        "sustainable_agriculture",
+        "modern_ag_science"
+      ],
+      "chapter_relevance": [
+        "ch2_sustainable_agriculture",
+        "ch2_modern_ag_science",
+        "ch1_background"
+      ],
+      "reading_notes_path": null,
+      "user_rating": null,
+      "added_date": "2026-11-29",
+      "read_date": null,
+      "bibtex_key": "raj_2025_revolutionizing",
+      "last_updated": "2026-11-29T16:43:22.405997+00:00"
+    },
+    {
+      "doi": "10.1155/ioa/9972955",
+      "title": "Climate‐Smart Agriculture: Effect of Climate Change on Food Security and Its Mitigation Strategies",
+      "authors": [
+        {
+          "name": "Temesgen  Chimdessa Begna",
+          "affiliation": "Ethiopian Institute of Agricultural Research"
+        },
+        {
+          "name": "Rusha Begna Wakweya",
+          "affiliation": "Ethiopian Forestry Development"
+        }
+      ],
+      "year": 2025,
+      "venue": "International Journal of Agronomy",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "https://doi.org/10.1155/ioa/9972955",
+      "abstract": "Global climate change has a detrimental effect on agricultural production, leading to food insecurity. It is the primary factor limiting crop productivity in arid and semi‐arid tropical regions. The increasing challenges posed by climate change necessitate innovative approaches to sustain global food security. This review examines climate‐smart agriculture (CSA) as a viable solution to address these challenges. CSA integrates sustainable farming practices that enhance productivity, promote resilience to climate impacts, reduce greenhouse gas emissions, and improve the adaptive capacities of agricultural systems. The review highlights key strategies within CSA, including the adoption of improved crop varieties, efficient water management, and agroecological techniques. It also discusses the socioeconomic implications of CSA, emphasizing the importance of stakeholder engagement and policy support for successful implementation. Relevant information was gathered using key terms such as CSA, climate change, adaptation, mitigation, and food security from databases like Scopus, Web of Science, and Google Scholar. The review underscores the potential of CSA to ensure food security in a changing climate while contributing to environmental sustainability. There is a pressing need to strengthen government policies and international cooperation to fund climate‐smart agricultural initiatives. This includes promoting knowledge‐sharing and providing financial incentives for farmers who adopt sustainable practices. Additionally, it is essential to encourage farmers to diversify crops and integrate livestock and agroecological practices to reduce risks associated with climate variability.",
+      "citation_count": 52,
+      "is_open_access": true,
+      "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/ioa/9972955",
+      "source_api": "openalex",
+      "status": "screened",
+      "relevance_tags": [
+        "sustainable_agriculture",
+        "modern_ag_science"
+      ],
+      "chapter_relevance": [
+        "ch2_sustainable_agriculture",
+        "ch2_modern_ag_science",
+        "ch1_background"
+      ],
+      "reading_notes_path": null,
+      "user_rating": null,
+      "added_date": "2026-11-29",
+      "read_date": null,
+      "bibtex_key": "begna_2025_climate",
+      "last_updated": "2026-11-29T16:43:22.487273+00:00"
     }
   ]
 }
