@@ -1,10 +1,10 @@
 {
-  "exported_at": "2026-12-06T16:48:50.044207+00:00",
+  "exported_at": "2026-12-13T23:29:26.657239+00:00",
   "stats": {
-    "total_sources": 522,
+    "total_sources": 523,
     "by_status": {
       "excluded": 60,
-      "screened": 461,
+      "screened": 462,
       "reading": 1
     },
     "by_year": {
@@ -16,13 +16,13 @@
       "2020": 63,
       "2021": 52,
       "2022": 63,
-      "2023": 58,
+      "2023": 59,
       "2024": 73,
       "2025": 59,
       "2026": 43
     },
     "by_chapter": {
-      "ch2_serious_games": 152,
+      "ch2_serious_games": 153,
       "ch4_game_mechanics": 21,
       "ch2_multiplayer_simulations": 84,
       "ch2_indigenous_knowledge": 85,
@@ -31,7 +31,7 @@
       "ch2_modern_ag_science": 72
     },
     "by_tag": {
-      "serious_games": 152,
+      "serious_games": 153,
       "multiplayer_simulations": 84,
       "indigenous_knowledge": 85,
       "sustainable_agriculture": 140,
@@ -12347,6 +12347,32 @@
       ],
       "bibtex_key": "sarkar_2026_climate",
       "added_date": "2026-12-06",
+      "read_date": null
+    },
+    {
+      "doi": "10.1007/s10209-023-00987-y",
+      "title": "Meaningful learning: motivations of older adults in serious games",
+      "authors": [
+        "Johnny Alexander Salazar Cardona",
+        "Jeferson Arango‐López",
+        "Francisco Luís Gutiérrez Vela",
+        "Fernando Moreira"
+      ],
+      "year": 2023,
+      "venue": "Universal Access in the Information Society",
+      "abstract": "",
+      "citation_count": 36,
+      "is_open_access": true,
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10012313/pdf/10209_2023_Article_987.pdf",
+      "status": "screened",
+      "relevance_tags": [
+        "serious_games"
+      ],
+      "chapter_relevance": [
+        "ch2_serious_games"
+      ],
+      "bibtex_key": "cardona_2023_meaningful",
+      "added_date": "2026-12-13",
       "read_date": null
     }
   ],

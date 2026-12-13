@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T16:48:49.929384+00:00",
+  "last_updated": "2026-12-13T23:29:26.564011+00:00",
   "sources": [
     {
       "doi": "10.2196/games.3804",
@@ -24727,6 +24727,52 @@
       "read_date": null,
       "bibtex_key": "sarkar_2026_climate",
       "last_updated": "2026-12-06T16:48:49.929373+00:00"
+    },
+    {
+      "doi": "10.1007/s10209-023-00987-y",
+      "title": "Meaningful learning: motivations of older adults in serious games",
+      "authors": [
+        {
+          "name": "Johnny Alexander Salazar Cardona",
+          "affiliation": "Universidad de Granada"
+        },
+        {
+          "name": "Jeferson Arango‐López",
+          "affiliation": "Universidad de Caldas"
+        },
+        {
+          "name": "Francisco Luís Gutiérrez Vela",
+          "affiliation": "Universidad de Granada"
+        },
+        {
+          "name": "Fernando Moreira",
+          "affiliation": "Universidade Portucalense"
+        }
+      ],
+      "year": 2023,
+      "venue": "Universal Access in the Information Society",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "url": "https://doi.org/10.1007/s10209-023-00987-y",
+      "abstract": "",
+      "citation_count": 36,
+      "is_open_access": true,
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10012313/pdf/10209_2023_Article_987.pdf",
+      "source_api": "openalex",
+      "status": "screened",
+      "relevance_tags": [
+        "serious_games"
+      ],
+      "chapter_relevance": [
+        "ch2_serious_games"
+      ],
+      "reading_notes_path": null,
+      "user_rating": null,
+      "added_date": "2026-12-13",
+      "read_date": null,
+      "bibtex_key": "cardona_2023_meaningful",
+      "last_updated": "2026-12-13T23:29:26.563996+00:00"
     }
   ]
 }
